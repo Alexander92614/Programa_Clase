@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Cola</title>
+r    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Gestión de Cola</h1>
+
+        <div class="controls">
+            <input type="text" id="nombre-persona" placeholder="Nombre de la persona">
+            <button id="btn-agregar">Agregar</button>
+            <button id="btn-atender">Atender</button>
+        </div>
+
+        <table id="tabla-cola">
+            <thead>
+                <tr>
+                    <th>Turno</th>
+                    <th>Nombre</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpo-tabla">
+                <!-- Las filas se agregarán aquí dinámicamente -->
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        
+    </script>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+    </script>
+
+</body>
+</html>
