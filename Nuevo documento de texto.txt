@@ -1,0 +1,3 @@
+git remote add origin https://github.com/Alexander92614/Programa_Clase.git
+git branch -M main
+git push -u origin main
